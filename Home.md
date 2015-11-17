@@ -1,3 +1,3 @@
-Welcome to the FirstDemo wiki!
+零碎知识点：
 
-为什么不是这样子
+android:clipChildren的意思：是否限制子View在其范围内
